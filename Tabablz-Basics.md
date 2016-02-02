@@ -1,5 +1,3 @@
-# Tabablz Basics
-
 This page provides a short introduction to get you started with Tabablz.
 
 ## Creating a TabablzControl
