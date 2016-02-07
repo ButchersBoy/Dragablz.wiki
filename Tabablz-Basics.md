@@ -15,3 +15,23 @@ This creates a basic `TabablzControl` which allows reordering of the tabs. The u
     </dragablz:TabablzControl>
 
 This creates a `TabablzControl` using `TextBlock` as child element, pointing `HeaderMemberPath` to the `Text` property of the `TextBlock`.
+
+## Content before and after tab headers
+
+It is possible to add content before and after the tabs using the `HeaderPrefixContent` and `HeaderSuffixContent` properties. Use `HeaderPrefixContentTemplate` and `HeaderSuffixContentTemplate` respectively to provide a template to your content in case it is something else than XAML.
+
+    <dragablz:TabablzControl HeaderSuffixContent="After">
+        <TextBlock Text="Tab 1"/>
+        <TextBlock Text="Tab 2"/>
+
+        <dragablz:TabablzControl.HeaderPrefixContent>
+           <TextBlock>Before</TextBlock>
+        </dragablz:TabablzControl.HeaderPrefixContent>        
+
+        <dragablz:TabablzControl.HeaderSuffixContentTemplate>
+          <DataTemplate>
+             <TextBlock Text="{Binding}" ToolTip="You can easily insert content here using HeaderSuffixContent"/>
+          </DataTemplate>
+        </dragablz:TabablzControl.HeaderSuffixContentTemplate>       
+
+    </dragablz:TabablzControl>
