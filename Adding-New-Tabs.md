@@ -1,6 +1,6 @@
-There are various mechanisms to help you add a new tab; choose the mechanism most appropriate for your application.
+There are a couple of mechanisms to help you add a new tab; choose the mechanism most appropriate for your application.
 
-# TabablzControl.AddItemCommand
+# Method 1) TabablzControl.AddItemCommand
 
 There is a routed command, which, if executed will add a new tab.  Before you use this you should be aware of ```TabablzControl.NewItemFactory```.
 
@@ -21,6 +21,6 @@ It is possible to execute the command from your own button (typically within the
 <Button Command="{x:Static dragablz:TabablzControl.AddItemCommand}" />
 ```
 
-# TabablzControl.AddItem
+# Method 2) TabablzControl.AddItem
 
 The static ```AddItem``` method can be called via code to add a new tab item.  The arguments allow you to control where the item should appear (as there maybe multiple active Windows/docks).
